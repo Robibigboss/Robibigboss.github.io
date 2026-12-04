@@ -1,7 +1,7 @@
 {
-  "name": "Robert Ivănescu — Meditații Matematică, Informatică (C++) și Robotică Craiova (Primară 9+ ani & Gimnaziu V–VIII)",
-  "short_name": "Meditații Robert Ivănescu",
-  "description": "Meditații fizice 1-la-1 în Craiova la Matematică, Informatică (C++) și Robotică (Arduino / ESP32) pentru copii începând cu 9 ani (primară) și elevi de gimnaziu (clasele V–VIII).",
+  "name": "Robert Ivănescu — Meditații Matematică Craiova (Primară 9+ ani & Gimnaziu V–VIII)",
+  "short_name": "Meditații Matematică Craiova",
+  "description": "Meditații fizice 1-la-1 la Matematică în Craiova pentru copii începând cu 9 ani (primară), elevi de gimnaziu (clasele V–VIII) și Evaluarea Națională.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",

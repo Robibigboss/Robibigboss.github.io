@@ -1,12 +1,10 @@
-# Robert-Cristian Ivănescu — Meditații Fizice 1-la-1 în Craiova: Matematică, Informatică (C++) și Robotică Copii (De la 9 ani / Primară și Gimnaziu V–VIII)
+# Robert-Cristian Ivănescu — Meditații Fizice 1-la-1 la Matematică în Craiova (De la 9 ani / Primară III–IV și Gimnaziu V–VIII)
 
-> Meditații individuale față în față în Craiova — fie în zona 1 Mai (lângă Facultatea de Medicină), fie la domiciliul elevului — la Matematică (inclusiv Evaluarea Națională), Informatică & Programare C++ și Robotică & Electronică (Starter Kit Arduino / ESP32, senzori și electronică analogică) pentru copii începând cu 9 ani (clasele III–IV) și elevi de gimnaziu (clasele V–VIII).
+> Meditații individuale față în față la Matematică în Craiova — fie în zona 1 Mai (lângă Facultatea de Medicină), fie la domiciliul elevului — pentru copii începând cu 9 ani (clasele III–IV), elevi de gimnaziu (clasele V–VIII), recuperare materie și Evaluarea Națională.
 
-## Pagini Dedicate pe Materii
+## Pagini
 - **Pagina principală:** https://robertdev.me/
 - **Meditații Matematică Craiova:** https://robertdev.me/meditatii-matematica-craiova/
-- **Meditații Informatică & C++ Craiova:** https://robertdev.me/meditatii-informatica-craiova/
-- **Robotică Copii Craiova (Arduino & ESP32):** https://robertdev.me/robotica-copii-craiova/
 
 ## Date de Contact & Profile Verificate
 - **Mentor:** Robert-Cristian Ivănescu (Robert Ivănescu)
@@ -19,5 +17,4 @@
 ## Metodologie și Organizare
 - **Ședință inițială de evaluare și probă:** 60 de minute față în față în Craiova — GRATUITĂ la locația din zona 1 Mai (lângă Medicină), fără obligații.
 - **Durată ședință standard:** 1 oră și 30 de minute (90 minute), cu opțiune de 2 ore la cerere.
-- **Robotică (Arduino & ESP32):** Toate Starter Kit-urile, senzorii și componentele de electronică analogică sunt asigurate de mentor la ședințele fizice.
-- **Certificare Oficială Arduino Education:** *Electronics and Physical Computing* (Data examenului: 2026-11-22, Certificate ID: `eb7b6523-0a6e-4d73-94f6-643d4c5f39ac`, document oficial: https://robertdev.me/certificat-arduino-robert-ivanescu.pdf).
+- **Niveluri acoperite:** Primară (clasele III–IV, de la 9 ani: calcul, fracții, metoda figurativă), Gimnaziu (clasele V–VII: algebră și geometrie), Clasa a VIII-a (Evaluarea Națională la Matematică).

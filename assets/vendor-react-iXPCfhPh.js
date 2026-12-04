@@ -1,4 +1,4 @@
-import{r as O}from"./vendor-icons-qHYWHtwr.js";var y={exports:{}},n={};/**
+import{r as O}from"./vendor-icons-CRtp_fX1.js";var y={exports:{}},n={};/**
  * @license React
  * react-dom.production.js
  *

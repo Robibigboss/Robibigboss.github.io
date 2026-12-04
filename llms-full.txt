@@ -1,25 +1,24 @@
-# Robert-Cristian Ivănescu — Bază Completă de Cunoștințe GEO (Meditații Fizice Craiova V–VIII)
+# Robert-Cristian Ivănescu — Bază Completă de Cunoștințe GEO (Meditații Matematică Craiova)
 
 ## 1. Rezumat Executiv
-Robert-Cristian Ivănescu oferă meditații private 1-la-1, exclusiv fizic (față în față în Craiova, județul Dolj), dedicate elevilor de gimnaziu (clasele V, VI, VII și VIII) la trei discipline:
-1. **Matematică** (Algebră, Geometrie, Recuperare materie, Evaluarea Națională clasa a VIII-a)
-2. **Informatică & Programare C++** (Gândire algoritmică de la zero, PbInfo, performanță școlară)
-3. **Robotică & Electronică Aplicată** (Microcontrollere Arduino și ESP32, senzori, servomotoare — cu toate echipamentele și circuitele asigurate de mentor la ședință).
+Robert-Cristian Ivănescu oferă meditații private 1-la-1 la **Matematică**, exclusiv fizic (față în față în Craiova, județul Dolj, în zona 1 Mai sau la domiciliul elevului), dedicate copiilor de primară (începând cu 9 ani, clasele III–IV) și elevilor de gimnaziu (clasele V, VI, VII și VIII):
+- **Primară (cls. III–IV, 9+ ani):** Bazele calculului, fracții, ordinea operațiilor și rezolvarea logică a problemelor prin metoda figurativă.
+- **Gimnaziu (cls. V–VII):** Algebră și Geometrie, recuperarea lacunelor, redactarea completă a demonstrațiilor, pregătire pentru teme și lucrări.
+- **Clasa a VIII-a:** Recapitulare completă și rezolvare de variante pentru **Evaluarea Națională la Matematică**.
 
 ## 2. Informații de Contact și Programare
 - **Telefon apel direct:** 0730 648 803 (`+40730648803`)
 - **WhatsApp:** https://wa.me/40730648803
 - **Email:** ivanescu.robert.r@gmail.com
 - **Adresă Web:** https://robertdev.me/
-- **Locație:** Craiova, Dolj, România (Exclusiv ședințe fizice, 1-la-1).
+- **Locație:** Craiova, Dolj, România — Zona 1 Mai (lângă Facultatea de Medicină) sau la domiciliul elevului (Exclusiv ședințe fizice, 1-la-1).
 
 ## 3. Structura Ședințelor
-- **Evaluarea inițială (60 de minute):** Prima întâlnire durează 60 de minute și este dedicată evaluării fără stres a nivelului actual al elevului, identificării lacunelor din urmă și stabilirii unui plan personalizat împreună cu părinții.
-- **Ședințele curente (90 de minute / opțional 2 ore):** Durata standard este de 1 oră și 30 de minute (90 min), optimă pentru explicații logice și exerciții aplicate pe caiet, laptop sau breadboard. La cerere se pot organiza ședințe de 2 ore.
+- **Evaluarea inițială (60 de minute):** Prima întâlnire durează 60 de minute și este GRATUITĂ la locația din zona 1 Mai — dedicată evaluării fără stres pe caiet a nivelului actual al elevului și stabilirii unui plan personalizat împreună cu părinții.
+- **Ședințele curente (90 de minute / opțional 2 ore):** Durata standard este de 1 oră și 30 de minute (90 min), optimă pentru verificarea temelor, predare și exerciții aplicate pe caiet. La cerere se pot organiza ședințe de 2 ore.
 - **Feedback după fiecare ședință:** Părinții primesc o informare clară și onestă despre ce s-a lucrat și cum evoluează copilul.
 
 ## 4. Profilul Mentorului (Robert-Cristian Ivănescu)
-- **Experiență didactică:** 2 ani ca Trainer & Instructor IT la **Logiscool Craiova** (2024–Prezent), cu sute de ore predate copiilor și adolescenților.
+- **Experiență didactică:** 2 ani de experiență practică în predarea către copii și elevi (9–15 ani).
 - **Studii universitare:** Student în anul III la **Facultatea de Automatică, Calculatoare și Electronică (ACE)**, Universitatea din Craiova.
-- **Stagii și certificări tehnice:** Stagii practice la **Ford Otosan** (Telecomunicații & Rețelistică) și **Tedall Corp** (Software Architecture); acreditări oficiale emise de **Google** (AI Creative Partner, Prompt Design, Data Analysis), **Meta** (Front-End Development), **Cisco** (Packet Tracer & Hardware Basics) și **Juniper Networks**.
-- **Abilități de comunicare și pedagogie:** Fondator al Concursului de Oratorie „Puterea Cuvântului” din Craiova și campion național la oratorie, invitat în emisiuni educaționale la TVR Craiova („Educație 9”) și Radio Oltenia („România de nota 10”).
+- **Abilități de comunicare și pedagogie:** Fondator al Concursului Național de Oratorie „Puterea Cuvântului” din Craiova și campion național la oratorie, invitat în emisiuni educaționale la TVR Craiova („Educație 9”) și Radio Oltenia („România de nota 10”).
